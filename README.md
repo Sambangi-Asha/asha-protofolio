@@ -25,7 +25,7 @@ My interests include Machine Learning, Deep Learning, Generative AI, Agentic AI 
 | CottonVision AI | Computer Vision | [Repository](https://github.com/Sambangi-Asha/CottonVision-AI) |
 | Liver Cirrhosis Detection | Machine Learning | [Repository](https://github.com/Sambangi-Asha/Liver-Cirrhosis-Detection-ML) |
 | HealthBlock AppointAI | Healthcare Technology | [Repository](https://github.com/Sambangi-Asha/HealthBlock-AppointAI) |
-| Indian Agricultural Crop Analysis | Data Analytics | [Live Demo](https://agricultural-crop-analysis.streamlit.app) |
+| Indian Agricultural Crop Analysis | Data Analytics | [Repository](https://github.com/Sambangi-Asha/Indian-Agricultural-Crop-Analysis) / [Live Demo](https://agricultural-crop-analysis.streamlit.app) |
 
 ## Portfolio Features
 
@@ -74,3 +74,4 @@ My interests include Machine Learning, Deep Learning, Generative AI, Agentic AI 
 **Learning continuously. Building intelligently. Creating meaningful impact.**
 
 Copyright 2026 Sambangi Asha Jyothi.
+
