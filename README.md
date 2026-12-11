@@ -1,22 +1,76 @@
-# Asha Portfolio 3.0
-Open index.html using VS Code Live Server or a browser. Deploy these files at the root of GitHub Pages.
+﻿# Sambangi Asha Jyothi | Developer Portfolio
 
-## Add your real assets
-- assets/profile.jpg: professional portrait
-- assets/project-1.png through project-4.png: PlacementAI, Liver Cirrhosis, HealthBlock, Crop Analysis respectively.
-- assets/certificate-1.jpg through certificate-4.jpg: NVIDIA, SAP, Cisco badge, Wiser respectively.
-Images appear automatically when present. No fake screenshots or certificates are supplied.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 
-The contact form opens an email draft; no server or automatic delivery. GitHub links point to the profile until exact repository URLs are supplied. The crop analysis demo is the only known live demo. Verify all credentials, project statuses and links before publishing.
+A modern, interactive developer portfolio showcasing my projects, technical skills, certifications and journey in Artificial Intelligence and Data Science.
 
-- assets/project-5.png: CottonVision AI screenshot.
+## Live Portfolio
 
-SAP certificate image and original PDF included. Other credentials require confirmation and images; LinkedIn profile linked.
+[![Explore Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-8B5CF6?style=for-the-badge)](https://sambangi-asha.github.io/asha-protofolio/)
 
-CottonVision AI includes five original screenshots in an expandable gallery. Click a screenshot to open the full image.
+## About Me
 
-PlacementAI includes 12 original screenshots in an expandable gallery. The sample account name is visible; confirm permission before publishing.
+I am a B.Tech Artificial Intelligence and Data Science student passionate about developing intelligent applications and solving real-world problems through technology.
 
-Liver Cirrhosis Detection includes three original screenshots. Synthetic demonstration only; not a diagnostic tool.
+My interests include Machine Learning, Deep Learning, Generative AI, Agentic AI and Full-Stack Development.
 
-NVIDIA and WISER original certificate images included as assets/certificate-1.webp and assets/certificate-4.webp. Cisco badge image remains pending.
+## Featured Projects
+
+| Project | Domain | Explore |
+|---|---|---|
+| PlacementAI | Multi-Agent AI | [Repository](https://github.com/Sambangi-Asha/PlacementAI) |
+| CottonVision AI | Computer Vision | [Repository](https://github.com/Sambangi-Asha/CottonVision-AI) |
+| Liver Cirrhosis Detection | Machine Learning | [Repository](https://github.com/Sambangi-Asha/Liver-Cirrhosis-Detection-ML) |
+| HealthBlock AppointAI | Healthcare Technology | [Repository](https://github.com/Sambangi-Asha/HealthBlock-AppointAI) |
+| Indian Agricultural Crop Analysis | Data Analytics | [Live Demo](https://agricultural-crop-analysis.streamlit.app) |
+
+## Portfolio Features
+
+- Modern AI-inspired Bento grid design
+- Responsive desktop and mobile layouts
+- Dark and light themes
+- Dynamic typing animations
+- Interactive technical skill cards
+- Project screenshot galleries
+- Professional certification showcase
+- Downloadable resume
+- Email-based contact form
+
+## Certifications
+
+| Organization | Certification |
+|---|---|
+| SAP | SAP Certified - Back-End Developer - ABAP Cloud |
+| NVIDIA | Fundamentals of Deep Learning |
+| Cisco | Python Essentials 1 |
+| WISER | Quantum Fundamentals |
+| IBM SkillsBuild | Artificial Intelligence Fundamentals |
+
+## Technology Stack
+
+- Frontend: HTML5, CSS3, JavaScript
+- Design: Bento Grid and CSS Animations
+- Version Control: Git and GitHub
+- Deployment: GitHub Pages
+
+## Run Locally
+
+1. Clone this repository.
+2. Open the project folder in VS Code.
+3. Open index.html using Live Server.
+4. Alternatively, run python -m http.server 8000.
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sambangi-ashajyothi/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sambangi-Asha/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge)](https://sambangi-asha.github.io/asha-protofolio/)
+
+---
+
+**Learning continuously. Building intelligently. Creating meaningful impact.**
+
+Copyright 2026 Sambangi Asha Jyothi.
